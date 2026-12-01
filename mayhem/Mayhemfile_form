@@ -1,0 +1,9 @@
+project: savantenvs/TGUI
+target: form
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/form/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_form
+    libfuzzer: true
+    timeout: 5

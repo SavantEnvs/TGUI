@@ -1,0 +1,9 @@
+project: savantenvs/TGUI
+target: richtext
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/richtext/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_richtext
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,15 @@
+Tabs.T {
+    Position = (10, 10);
+    Tabs = ["One", "Two", "Three"];
+    Selected = 1;
+}
+Button.b {
+    Position = (T.right + 5, T.bottom);
+    Size = (&.width / 3, 30);
+    Text = "Hi";
+}
+RichTextLabel.R {
+    Position = (b.left, b.bottom + 10%);
+    Size = ("min(200, &.w)", 100);
+    Text = "<b>bold</b> <color=red>red</color>";
+}
